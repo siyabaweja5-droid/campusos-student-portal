@@ -1,0 +1,323 @@
+{
+  "timetable": [
+    {
+      "id": "tt1",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "subject": "Front End Engineering-II",
+      "classroom": "Turing Block · 204"
+    },
+    {
+      "id": "tt2",
+      "day": "Monday",
+      "startTime": "10:15",
+      "endTime": "11:15",
+      "subject": "Database Management Systems",
+      "classroom": "Newton Block · 108"
+    },
+    {
+      "id": "tt3",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "subject": "Java Programming",
+      "classroom": "Turing Block · Lab 3"
+    },
+    {
+      "id": "tt4",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "subject": "Discrete Mathematics",
+      "classroom": "Newton Block · 201"
+    },
+    {
+      "id": "tt5",
+      "day": "Tuesday",
+      "startTime": "10:15",
+      "endTime": "12:15",
+      "subject": "Front End Engineering-II Lab",
+      "classroom": "Turing Block · Lab 1"
+    },
+    {
+      "id": "tt6",
+      "day": "Wednesday",
+      "startTime": "09:30",
+      "endTime": "10:30",
+      "subject": "Database Management Systems",
+      "classroom": "Newton Block · 108"
+    },
+    {
+      "id": "tt7",
+      "day": "Wednesday",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "subject": "Java Programming",
+      "classroom": "Turing Block · 206"
+    },
+    {
+      "id": "tt8",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "subject": "Discrete Mathematics",
+      "classroom": "Newton Block · 201"
+    },
+    {
+      "id": "tt9",
+      "day": "Thursday",
+      "startTime": "11:15",
+      "endTime": "13:15",
+      "subject": "DBMS Lab",
+      "classroom": "Newton Block · Lab 2"
+    },
+    {
+      "id": "tt10",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "subject": "Front End Engineering-II",
+      "classroom": "Turing Block · 204"
+    },
+    {
+      "id": "tt11",
+      "day": "Friday",
+      "startTime": "10:15",
+      "endTime": "11:15",
+      "subject": "Java Programming",
+      "classroom": "Turing Block · 206"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "a1",
+      "subject": "Front End Engineering-II",
+      "code": "CS301",
+      "present": 20,
+      "total": 24
+    },
+    {
+      "id": "a2",
+      "subject": "Database Management Systems",
+      "code": "CS302",
+      "present": 15,
+      "total": 19
+    },
+    {
+      "id": "a3",
+      "subject": "Java Programming",
+      "code": "CS303",
+      "present": 16,
+      "total": 19
+    },
+    {
+      "id": "a4",
+      "subject": "Discrete Mathematics",
+      "code": "MA201",
+      "present": 11,
+      "total": 16
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub1",
+      "name": "Front End Engineering-II",
+      "credits": 4,
+      "isSample": true
+    },
+    {
+      "id": "sub2",
+      "name": "Database Management Systems",
+      "credits": 4,
+      "isSample": true
+    },
+    {
+      "id": "sub3",
+      "name": "Java Programming",
+      "credits": 3,
+      "isSample": true
+    },
+    {
+      "id": "sub4",
+      "name": "Discrete Mathematics",
+      "credits": 3,
+      "isSample": true
+    }
+  ],
+  "marks": [
+    {
+      "id": "m1",
+      "subject": "Front End Engineering-II",
+      "assessment": "Mid Semester",
+      "maximum": 40,
+      "obtained": 35,
+      "credits": 4,
+      "isSample": true
+    },
+    {
+      "id": "m2",
+      "subject": "Front End Engineering-II",
+      "assessment": "React Lab Evaluation",
+      "maximum": 25,
+      "obtained": 23,
+      "credits": 4,
+      "isSample": true
+    },
+    {
+      "id": "m3",
+      "subject": "Database Management Systems",
+      "assessment": "Mid Semester",
+      "maximum": 30,
+      "obtained": 25,
+      "credits": 4,
+      "isSample": true
+    },
+    {
+      "id": "m4",
+      "subject": "Database Management Systems",
+      "assessment": "SQL Quiz 1",
+      "maximum": 20,
+      "obtained": 17,
+      "credits": 4,
+      "isSample": true
+    },
+    {
+      "id": "m5",
+      "subject": "Java Programming",
+      "assessment": "Practical Assessment",
+      "maximum": 25,
+      "obtained": 21,
+      "credits": 3,
+      "isSample": true
+    },
+    {
+      "id": "m6",
+      "subject": "Discrete Mathematics",
+      "assessment": "Unit Test 1",
+      "maximum": 20,
+      "obtained": 15,
+      "credits": 3,
+      "isSample": true
+    }
+  ],
+  "assignments": [
+    {
+      "id": "as1",
+      "title": "React Lazy Loading & Hooks Lab",
+      "course": "Front End Engineering-II",
+      "due": "2026-12-18",
+      "status": "Submitted",
+      "description": "Implement route-level code splitting with React.lazy and Suspense."
+    },
+    {
+      "id": "as2",
+      "title": "SQL Joins & Normalization Worksheet",
+      "course": "Database Management Systems",
+      "due": "2026-12-20",
+      "status": "Pending",
+      "description": "Solve 3NF normalization and multi-table join queries."
+    },
+    {
+      "id": "as3",
+      "title": "OOP & Collections Case Study",
+      "course": "Java Programming",
+      "due": "2026-12-14",
+      "status": "Submitted",
+      "description": "Design a thread-safe inventory utility using Java Collections."
+    }
+  ],
+  "library": [
+    {
+      "id": "b1",
+      "title": "Eloquent JavaScript (4th Edition)",
+      "author": "Marijn Haverbeke",
+      "isbn": "978-1718504103",
+      "category": "Web Development",
+      "branch": "Central Library (Turing Plaza)",
+      "shelf": "Rack CS-14 · Row 2",
+      "totalCopies": 8,
+      "availableCopies": 3,
+      "description": "A modern introduction to JavaScript, DOM programming, asynchronous workflows, and Node.js patterns.",
+      "isSample": true
+    },
+    {
+      "id": "b2",
+      "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+      "author": "Robert C. Martin",
+      "isbn": "978-0132350884",
+      "category": "Software Engineering",
+      "branch": "Central Library (Turing Plaza)",
+      "shelf": "Rack SE-04 · Row 1",
+      "totalCopies": 6,
+      "availableCopies": 2,
+      "description": "Practical principles, patterns, and refactoring techniques for writing maintainable, readable code.",
+      "isSample": true
+    },
+    {
+      "id": "b3",
+      "title": "Database System Concepts (7th Edition)",
+      "author": "Abraham Silberschatz, Henry F. Korth",
+      "isbn": "978-0078022159",
+      "category": "Databases",
+      "branch": "Engineering Reference Wing",
+      "shelf": "Rack DB-09 · Row 3",
+      "totalCopies": 10,
+      "availableCopies": 0,
+      "description": "Comprehensive reference covering relational algebra, SQL, query optimization, transactions, and NoSQL systems.",
+      "isSample": true
+    },
+    {
+      "id": "b4",
+      "title": "Effective Java (3rd Edition)",
+      "author": "Joshua Bloch",
+      "isbn": "978-0134685991",
+      "category": "Programming",
+      "branch": "Central Library (Turing Plaza)",
+      "shelf": "Rack CS-19 · Row 4",
+      "totalCopies": 5,
+      "availableCopies": 4,
+      "description": "Best practices and idiomatic patterns for modern Java APIs, generics, lambdas, and concurrency.",
+      "isSample": true
+    },
+    {
+      "id": "b5",
+      "title": "Discrete Mathematics and Its Applications",
+      "author": "Kenneth H. Rosen",
+      "isbn": "978-1259676512",
+      "category": "Mathematics",
+      "branch": "Science & Foundation Library",
+      "shelf": "Rack MA-02 · Row 1",
+      "totalCopies": 12,
+      "availableCopies": 5,
+      "description": "Foundational textbook on logic, set theory, combinatorics, graph theory, and discrete probability.",
+      "isSample": true
+    },
+    {
+      "id": "b6",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "isbn": "978-1449373320",
+      "category": "Distributed Systems",
+      "branch": "Engineering Reference Wing",
+      "shelf": "Rack DS-01 · Row 2",
+      "totalCopies": 4,
+      "availableCopies": 0,
+      "description": "Deep dive into reliable, scalable, and maintainable data architectures, replication, and stream processing.",
+      "isSample": true
+    },
+    {
+      "id": "b7",
+      "title": "The Design of Everyday Things",
+      "author": "Don Norman",
+      "isbn": "978-0465050659",
+      "category": "UI/UX & Design",
+      "branch": "Design & Architecture Wing (Picasso)",
+      "shelf": "Rack UX-07 · Row 1",
+      "totalCopies": 6,
+      "availableCopies": 3,
+      "description": "Classic guide to human-centered design, affordances, feedback loops, and intuitive product interfaces.",
+      "isSample": true
+    }
+  ]
+}
